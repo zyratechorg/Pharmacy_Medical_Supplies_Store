@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Register - MediNova</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <script>
         if (localStorage.getItem('theme') === 'dark') {
             document.documentElement.classList.add('dark');
@@ -62,19 +62,13 @@
 <body class="bg-[#f5f7fc] dark:bg-[#001c37] text-slate-800 dark:text-white font-sans antialiased min-h-screen flex flex-col justify-center items-center p-4 sm:p-6 transition-colors duration-300 relative">
 
     <!-- Top Navigation Controls -->
-    <div class="fixed top-4 left-4 right-4 flex justify-between items-center z-20 max-w-7xl mx-auto pointer-events-none">
-        <a href="../medinova_home/code.html" class="pointer-events-auto inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all">
-            <span class="material-symbols-outlined text-sm">arrow_back</span>
-            Back to Home
-        </a>
-        <div class="flex items-center gap-2">
-            <button id="rtl-toggle" class="pointer-events-auto p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center" title="Toggle RTL direction">
-                <span class="material-symbols-outlined text-xl">swap_horiz</span>
-            </button>
-            <button id="dark-toggle" class="pointer-events-auto p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center" title="Toggle Theme">
-                <span class="material-symbols-outlined text-xl">dark_mode</span>
-            </button>
-        </div>
+    <div class="fixed top-4 right-4 flex items-center gap-2 z-20 pointer-events-auto">
+        <button id="rtl-toggle" class="p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center cursor-pointer" title="Toggle RTL direction">
+            <span class="material-symbols-outlined text-xl">swap_horiz</span>
+        </button>
+        <button id="dark-toggle" class="p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center cursor-pointer" title="Toggle Theme">
+            <span class="material-symbols-outlined text-xl">dark_mode</span>
+        </button>
     </div>
 
     <!-- Register Card Container -->
@@ -82,11 +76,11 @@
         
         <!-- Brand Header -->
         <div class="flex flex-col items-center text-center">
-            <a href="../medinova_home/code.html" class="inline-flex items-center gap-3 group">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#00355f] to-[#2d6197] flex items-center justify-center text-white shadow-md shadow-[#00355f]/20 group-hover:scale-105 transition-transform">
+            <a href="../medinova_home/code.html" class="inline-flex items-center gap-2 group cursor-pointer">
+                <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
                     <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
                 </div>
-                <span class="font-heading font-bold text-2xl tracking-tight text-[#00355f] dark:text-white">MediNova</span>
+                <span class="font-extrabold text-2xl text-primary dark:text-white">MediNova</span>
             </a>
             <h1 class="font-heading font-bold text-2xl text-slate-900 dark:text-white mt-6 mb-1">Join MediNova</h1>
             <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">Create your precision healthcare account</p>

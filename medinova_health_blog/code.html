@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Health Blog - MediNova</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
     <script>
         if (localStorage.getItem('theme') === 'dark') {
             document.documentElement.classList.add('dark');
@@ -65,16 +65,15 @@
 </head>
 
 <body class="bg-[#f8f9ff] dark:bg-[#001c37] text-on-surface font-sans antialiased min-h-screen flex flex-col justify-between">
-    <!-- Top Navigation Bar -->
-    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-[#001c37]/80 backdrop-blur-md border-b border-slate-200 dark:border-white/10 px-4 md:px-10 py-4">
+    <nav class="sticky top-0 z-50 bg-white/90 dark:bg-[#001c37]/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10 px-4 md:px-10 py-4 relative">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <a class="flex items-center gap-2 group" href="../medinova_home/code.html">
-                <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md">
+            <a class="flex items-center gap-2 group cursor-pointer" href="../medinova_home/code.html">
+                <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
                     <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
                 </div>
-                <span class="font-bold text-2xl text-primary dark:text-white">MediNova</span>
+                <span class="font-extrabold text-2xl text-primary dark:text-white">MediNova</span>
             </a>
-            <nav class="hidden md:flex items-center gap-5 text-sm font-medium">
+            <nav class="hidden xl:flex items-center gap-5 text-sm font-medium">
                 <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="../medinova_home/code.html">Home</a>
                 <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="../medinova_home_2/code.html">Home 2</a>
                 <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="../medinova_about_us/code.html">About</a>
@@ -83,28 +82,45 @@
                 <a class="text-primary dark:text-white font-bold border-b-2 border-primary pb-1" href="../medinova_health_blog/code.html">Blog</a>
                 <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="../medinova_contact/code.html">Contact</a>
             </nav>
-            <div class="hidden md:flex items-center gap-3">
-                <button id="dark-toggle" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Toggle dark mode">
+            <div class="hidden xl:flex items-center gap-3">
+                <button class="dark-toggle p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle dark mode">
                     <span class="material-symbols-outlined">dark_mode</span>
                 </button>
-                <button id="rtl-toggle" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Toggle RTL direction">
+                <button class="rtl-toggle p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle RTL direction">
                     <span class="material-symbols-outlined">swap_horiz</span>
                 </button>
-                <a href="../medinova_register/code.html" class="text-primary border-2 border-primary px-5 py-2 rounded-full font-semibold">Register</a>
-                <a href="../medinova_contact/code.html" class="bg-primary text-white px-5 py-2 rounded-full font-semibold">Upload Prescription</a>
+                <a href="../medinova_register/code.html" class="text-primary border-2 border-primary px-5 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">Register</a>
+                <a href="../medinova_contact/code.html" class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">Upload Prescription</a>
             </div>
-            <button id="menu-toggle" class="md:hidden p-2 text-slate-700 dark:text-white">
-                <span class="material-symbols-outlined">menu</span>
+            <button id="menu-toggle" class="xl:hidden p-2 text-slate-700 dark:text-white focus:outline-none hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-3xl">menu</span>
             </button>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-[#001c37] border-t px-6 py-4 flex flex-col gap-3">
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_home/code.html">Home</a>
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_home_2/code.html">Home 2</a>
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_about_us/code.html">About Us</a>
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_products/code.html">Products</a>
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_services/code.html">Services</a>
-            <a class="text-primary font-bold py-2" href="../medinova_health_blog/code.html">Health Blog</a>
-            <a class="text-slate-700 dark:text-white py-2" href="../medinova_contact/code.html">Contact Us</a>
+        <div id="mobile-menu" class="hidden xl:hidden absolute top-full left-0 right-0 z-50 bg-white/95 dark:bg-[#001c37]/95 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 px-6 py-6 flex flex-col gap-4 shadow-2xl">
+            <div class="flex flex-col gap-2 text-center sm:text-left">
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_home/code.html">Home</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_home_2/code.html">Home 2</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_about_us/code.html">About Us</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_products/code.html">Products</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_services/code.html">Services</a>
+                <a class="text-primary dark:text-white font-bold py-2 border-b border-slate-100 dark:border-slate-800" href="../medinova_health_blog/code.html">Health Blog</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_contact/code.html">Contact Us</a>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-white/10">
+                <span class="text-sm font-semibold text-slate-600 dark:text-slate-300">Settings:</span>
+                <div class="flex items-center gap-3">
+                    <button class="dark-toggle p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-white hover:bg-slate-200 transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle dark mode">
+                        <span class="material-symbols-outlined">dark_mode</span>
+                    </button>
+                    <button class="rtl-toggle p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-white hover:bg-slate-200 transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle RTL direction">
+                        <span class="material-symbols-outlined">swap_horiz</span>
+                    </button>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <a href="../medinova_register/code.html" class="flex-1 text-center text-primary border-2 border-primary px-5 py-2.5 rounded-full font-semibold hover:bg-primary hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">Register</a>
+                <a href="../medinova_contact/code.html" class="flex-1 text-center bg-primary text-white px-5 py-2.5 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">Upload Prescription</a>
+            </div>
         </div>
     </nav>
 
@@ -112,22 +128,22 @@
     <main>
         <!-- Section 1: Featured Article Hero -->
         <section class="py-16 px-4 md:px-10 bg-gradient-to-b from-blue-50/50 to-transparent dark:from-transparent">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <span class="bg-secondary/10 text-secondary font-bold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider">Featured Article</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-center lg:text-left">
+                <div class="space-y-6 flex flex-col items-center lg:items-start">
+                    <span class="bg-emerald-500/10 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 font-bold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider mx-auto lg:mx-0">Featured Article</span>
                     <h1 class="text-3xl lg:text-5xl font-bold text-primary dark:text-white leading-tight">Understanding Medication Adherence &amp; Long-Term Health</h1>
-                    <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                    <p class="text-slate-600 dark:text-slate-200 text-base leading-relaxed max-w-xl mx-auto lg:mx-0">
                         Discover why taking chronic condition medications on schedule matters, how to handle missed doses safely, and practical tips from clinical pharmacists.
                     </p>
-                    <div class="flex items-center gap-4 text-xs text-slate-500 pt-2">
-                        <span>By Dr. Aris Thorne, PharmD</span>
+                    <div class="flex items-center justify-center lg:justify-start gap-4 text-xs text-slate-500 dark:text-slate-400 pt-2">
+                        <span class="font-semibold dark:text-slate-300">By Dr. Aris Thorne, PharmD</span>
                         <span>•</span>
                         <span>5 Min Read</span>
                         <span>•</span>
                         <span>Aug 2026</span>
                     </div>
                 </div>
-                <div class="h-96 rounded-3xl overflow-hidden shadow-2xl relative border border-slate-200 dark:border-slate-800">
+                <div class="h-96 w-full rounded-3xl overflow-hidden shadow-2xl relative border border-slate-200 dark:border-slate-800 bg-slate-900">
                     <img src="../image/c.jpg" alt="Featured Article" class="w-full h-full object-cover" />
                 </div>
             </div>
@@ -144,69 +160,81 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <!-- Blog 1 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/aaada.jpg" alt="Immunity Boosters" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-primary/10 text-primary font-bold px-2.5 py-1 rounded-full uppercase">Wellness</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">Natural Ways to Boost Your Immune System</h3>
-                            <p class="text-xs text-slate-500">Evidence-based advice on vitamins, sleep, and nutrition to support daily immunity.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-primary/10 text-primary dark:bg-emerald-500/20 dark:text-emerald-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Wellness</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">Natural Ways to Boost Your Immune System</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Evidence-based advice on vitamins, sleep, and nutrition to support daily immunity.</p>
                         </div>
                     </div>
                     <!-- Blog 2 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/csc.jpg" alt="Prescription Safety" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-secondary/10 text-secondary font-bold px-2.5 py-1 rounded-full uppercase">Safety</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">5 Common Drug Interaction Red Flags</h3>
-                            <p class="text-xs text-slate-500">Learn how OTC drugs and supplements can interact with your prescribed medication.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-secondary/10 text-secondary dark:bg-sky-500/20 dark:text-sky-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Safety</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">5 Common Drug Interaction Red Flags</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Learn how OTC drugs and supplements can interact with your prescribed medication.</p>
                         </div>
                     </div>
                     <!-- Blog 3 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/cscsdc.jpg" alt="Blood Pressure Management" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-amber-500/10 text-amber-600 font-bold px-2.5 py-1 rounded-full uppercase">Cardiology</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">Managing High Blood Pressure Effectively</h3>
-                            <p class="text-xs text-slate-500">Key steps for accurate home monitoring, diet adjustments, and therapeutic compliance.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-amber-500/10 text-amber-600 dark:bg-amber-500/20 dark:text-amber-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Cardiology</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">Managing High Blood Pressure Effectively</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Key steps for accurate home monitoring, diet adjustments, and therapeutic compliance.</p>
                         </div>
                     </div>
                     <!-- Blog 4 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/scsccsd.jpg" alt="Heart Health Guide" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-red-500/10 text-red-600 font-bold px-2.5 py-1 rounded-full uppercase">Heart Care</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">Comprehensive Cardiac Health Protocol</h3>
-                            <p class="text-xs text-slate-500">Essential habits for maintaining vascular health and lipid balance.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-red-500/10 text-red-600 dark:bg-red-500/20 dark:text-red-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Heart Care</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">Comprehensive Cardiac Health Protocol</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Essential habits for maintaining vascular health and lipid balance.</p>
                         </div>
                     </div>
                     <!-- Blog 5 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/cscsdc.jpg" alt="Diabetes Management" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-blue-500/10 text-blue-600 font-bold px-2.5 py-1 rounded-full uppercase">Endocrinology</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">Glucose Tracking &amp; Insulin Balance</h3>
-                            <p class="text-xs text-slate-500">Practical guidance on glycemic index foods and blood glucose monitoring.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-blue-500/10 text-blue-600 dark:bg-blue-500/20 dark:text-blue-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Endocrinology</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">Glucose Tracking &amp; Insulin Balance</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Practical guidance on glycemic index foods and blood glucose monitoring.</p>
                         </div>
                     </div>
                     <!-- Blog 6 -->
-                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between">
-                        <div class="h-48 overflow-hidden">
+                    <div class="bg-slate-50 dark:bg-[#001c37] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-800 shadow-sm tilt-card reveal-up flex flex-col justify-between h-full">
+                        <div class="h-48 overflow-hidden shrink-0">
                             <img src="../image/zdcsdcc.jpg" alt="Winter Care Guide" class="w-full h-full object-cover" />
                         </div>
-                        <div class="p-6 space-y-3">
-                            <span class="text-[10px] bg-emerald-500/10 text-emerald-600 font-bold px-2.5 py-1 rounded-full uppercase">Preventive Care</span>
-                            <h3 class="font-bold text-lg text-primary dark:text-white">Seasonal Respiratory Health Shield</h3>
-                            <p class="text-xs text-slate-500">Protecting your lungs and respiratory tract against seasonal viral threats.</p>
+                        <div class="p-6 flex flex-col justify-between flex-1">
+                            <div>
+                                <span class="inline-block text-[10px] bg-emerald-500/10 text-emerald-600 dark:bg-emerald-500/20 dark:text-emerald-300 font-bold px-2.5 py-1 rounded-full uppercase mb-2.5">Preventive Care</span>
+                                <h3 class="font-bold text-base sm:text-lg text-primary dark:text-white line-clamp-2 min-h-[3.5rem] leading-snug">Seasonal Respiratory Health Shield</h3>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 min-h-[2.5rem] leading-relaxed pt-2">Protecting your lungs and respiratory tract against seasonal viral threats.</p>
                         </div>
                     </div>
                 </div>
@@ -313,7 +341,7 @@
         </div>
 
         <div class="max-w-7xl mx-auto pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
-            <p>© 2024 MediNova Pharmacy &amp; Healthcare Platform. All rights reserved.</p>
+            <p>© 2026 MediNova Pharmacy &amp; Healthcare Platform. All rights reserved.</p>
             <div class="flex items-center gap-4">
                 <span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-emerald-400">verified</span> HIPAA Compliant</span>
                 <span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-emerald-400">lock</span> 256-Bit SSL Encrypted</span>
@@ -331,26 +359,24 @@
                     mobileMenu.classList.toggle("hidden");
                 });
             }
-            const darkToggle = document.getElementById("dark-toggle");
-            if (darkToggle) {
-                darkToggle.addEventListener("click", function () {
-                    const isDark = document.documentElement.classList.toggle("dark");
-                    localStorage.setItem("theme", isDark ? "dark" : "light");
+            document.querySelectorAll('.dark-toggle').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const isDark = document.documentElement.classList.toggle('dark');
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
                 });
-            }
-            const rtlToggle = document.getElementById("rtl-toggle");
-            if (rtlToggle) {
-                rtlToggle.addEventListener("click", function () {
-                    const isRtl = document.documentElement.getAttribute("dir") === "rtl";
+            });
+            document.querySelectorAll('.rtl-toggle').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const isRtl = document.documentElement.getAttribute('dir') === 'rtl';
                     if (isRtl) {
-                        document.documentElement.setAttribute("dir", "ltr");
-                        localStorage.setItem("dir", "ltr");
+                        document.documentElement.setAttribute('dir', 'ltr');
+                        localStorage.setItem('dir', 'ltr');
                     } else {
-                        document.documentElement.setAttribute("dir", "rtl");
-                        localStorage.setItem("dir", "rtl");
+                        document.documentElement.setAttribute('dir', 'rtl');
+                        localStorage.setItem('dir', 'rtl');
                     }
                 });
-            }
+            });
 
             document.querySelectorAll('.tilt-card').forEach(card => {
                 card.addEventListener('mousemove', e => {
