@@ -93,22 +93,23 @@
                 <a href="../medinova_register/code.html" class="text-primary border-2 border-primary px-5 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">Register</a>
                 <a href="../medinova_contact/code.html" class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">Upload Prescription</a>
             </div>
-            <button id="menu-toggle" class="xl:hidden p-2 text-slate-700 dark:text-white focus:outline-none hover:text-primary transition-colors">
-                <span class="material-symbols-outlined text-3xl">menu</span>
+            <button id="menu-toggle" aria-label="Toggle menu" class="xl:hidden p-2 text-slate-700 dark:text-white focus:outline-none hover:text-primary transition-colors">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
             </button>
         </div>
         <div id="mobile-menu" class="hidden xl:hidden absolute top-full left-0 right-0 z-50 bg-white/95 dark:bg-[#001c37]/95 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 px-6 py-6 flex flex-col gap-4 shadow-2xl">
             <div class="flex flex-col gap-2 text-center sm:text-left">
                 <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_home/code.html">Home</a>
                 <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_home_2/code.html">Home 2</a>
-                <a class="text-primary dark:text-white font-bold py-2 border-b border-slate-100 dark:border-slate-800" href="../medinova_about_us/code.html">About Us</a>
+                <a class="text-primary dark:text-white font-bold py-2 border-b border-slate-100 dark:border-slate-800" href="../medinova_about_us/code.html">About</a>
                 <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_products/code.html">Products</a>
                 <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_services/code.html">Services</a>
-                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_health_blog/code.html">Health Blog</a>
-                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_contact/code.html">Contact Us</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_health_blog/code.html">Blog</a>
+                <a class="text-slate-700 dark:text-slate-200 py-2 border-b border-slate-100 dark:border-slate-800 hover:text-primary transition-colors" href="../medinova_contact/code.html">Contact</a>
             </div>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-white/10">
-                <span class="text-sm font-semibold text-slate-600 dark:text-slate-300">Settings:</span>
+            <div class="flex items-center justify-end pt-2 border-t border-slate-200 dark:border-white/10">
                 <div class="flex items-center gap-3">
                     <button class="dark-toggle p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-white hover:bg-slate-200 transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle dark mode">
                         <span class="material-symbols-outlined">dark_mode</span>
@@ -129,14 +130,14 @@
     <main>
         <!-- Section 1: Hero & Brand Mission -->
         <section class="py-16 px-4 md:px-10 bg-gradient-to-b from-blue-50/50 to-transparent dark:from-transparent">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-center lg:text-left">
-                <div class="space-y-6 flex flex-col items-center lg:items-start">
-                    <span class="bg-primary/10 text-primary font-bold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider mx-auto lg:mx-0">Pioneering Healthcare</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-center lg:text-start rtl:text-right">
+                <div class="space-y-6 flex flex-col items-center lg:items-start rtl:items-start">
+                    <span class="bg-primary/10 text-primary font-bold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider mx-auto lg:mx-0 rtl:mr-0 rtl:ml-auto">Pioneering Healthcare</span>
                     <h1 class="text-4xl lg:text-5xl font-bold text-primary dark:text-white leading-tight">Redefine Your Pharmacy Experience</h1>
-                    <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 rtl:mr-0 rtl:ml-auto">
                         Founded with a mission to deliver precision medicine and uncompromised care, MediNova integrates accredited pharmacists with modern logistics to ensure genuine medication reaches every home seamlessly.
                     </p>
-                    <div class="pt-4 flex justify-center lg:justify-start w-full">
+                    <div class="pt-4 flex justify-center lg:justify-start rtl:justify-start w-full">
                         <a href="../medinova_services/code.html" class="bg-primary text-white px-6 py-3.5 rounded-xl font-bold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg active:scale-95 cursor-pointer">Explore Our Services</a>
                     </div>
                 </div>
@@ -224,23 +225,23 @@
                 <div class="space-y-6">
                     <h2 class="text-3xl font-bold text-white">Trusted by Thousands Across the Region</h2>
                     <p class="text-white/80 leading-relaxed">Our state-of-the-art automated fulfillment center operates around the clock to deliver life-saving medications with unmatched speed and accuracy.</p>
-                    <div class="grid grid-cols-3 gap-6 pt-4 text-center">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 text-center">
                         <div class="bg-white/10 p-4 rounded-xl border border-white/20">
-                            <span class="block text-3xl font-bold text-white">50,000+</span>
+                            <span class="block text-2xl sm:text-3xl font-bold text-white">50,000+</span>
                             <span class="text-xs text-white/70">Patients Served</span>
                         </div>
                         <div class="bg-white/10 p-4 rounded-xl border border-white/20">
-                            <span class="block text-3xl font-bold text-white">100%</span>
+                            <span class="block text-2xl sm:text-3xl font-bold text-white">100%</span>
                             <span class="text-xs text-white/70">Genuine Guaranteed</span>
                         </div>
                         <div class="bg-white/10 p-4 rounded-xl border border-white/20">
-                            <span class="block text-3xl font-bold text-white">24/7</span>
+                            <span class="block text-2xl sm:text-3xl font-bold text-white">24/7</span>
                             <span class="text-xs text-white/70">Active Support</span>
                         </div>
                     </div>
                 </div>
                 <div class="h-80 rounded-2xl overflow-hidden shadow-xl border border-white/20">
-                    <img src="../image/dssssssv.jpg" alt="Fulfillment Center" class="w-full h-full object-cover" />
+                    <img src="https://images.stockcake.com/public/c/2/7/c27c365f-03c6-4e3d-a40d-e55099bf01cf_large/automated-fulfillment-center-stockcake.jpg" alt="Fulfillment Center" class="w-full h-full object-cover" />
                 </div>
             </div>
         </section>
