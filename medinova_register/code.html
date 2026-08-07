@@ -66,32 +66,34 @@
     </style>
 </head>
 
-<body class="bg-[#f5f7fc] dark:bg-[#001c37] text-slate-800 dark:text-white font-sans antialiased min-h-screen flex flex-col justify-center items-center p-4 sm:p-6 transition-colors duration-300 relative">
+<body class="bg-[#f5f7fc] dark:bg-[#001c37] text-slate-800 dark:text-white font-sans antialiased min-h-screen flex flex-col justify-center items-center p-4 transition-colors duration-300 relative">
 
-    <!-- Top Navigation Controls -->
-    <div class="fixed top-4 right-4 flex items-center gap-2 z-20 pointer-events-auto">
-        <button id="rtl-toggle" class="p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center cursor-pointer" title="Toggle RTL direction">
-            <span class="material-symbols-outlined text-xl">swap_horiz</span>
-        </button>
-        <button id="dark-toggle" class="p-2.5 rounded-full bg-white/80 dark:bg-[#08223d]/80 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary-fixed shadow-sm transition-all flex items-center justify-center cursor-pointer" title="Toggle Theme">
+    <!-- Top floating dark/RTL toggles -->
+    <div class="fixed top-4 right-4 z-50 flex items-center gap-2">
+        <button class="dark-toggle p-2.5 rounded-full bg-white dark:bg-[#08223d] border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer shadow-sm" title="Toggle dark mode">
             <span class="material-symbols-outlined text-xl">dark_mode</span>
+        </button>
+        <button class="rtl-toggle p-2.5 rounded-full bg-white dark:bg-[#08223d] border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all cursor-pointer shadow-sm" title="Toggle RTL direction">
+            <span class="material-symbols-outlined text-xl">swap_horiz</span>
         </button>
     </div>
 
-    <!-- Register Card Container -->
-    <div class="w-full max-w-[460px] bg-white dark:bg-[#08223d] border border-slate-100 dark:border-white/10 rounded-3xl p-8 sm:p-10 shadow-[0_20px_50px_rgba(0,53,95,0.08)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.5)] my-12 relative z-10">
-        
-        <!-- Brand Header -->
-        <div class="flex flex-col items-center text-center">
-            <a href="../medinova_home/code.html" class="inline-flex items-center gap-2 group cursor-pointer">
-                <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
-                    <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
-                </div>
-                <span class="brand-title font-extrabold text-2xl tracking-tight text-primary dark:text-white font-sans">MediNova</span>
-            </a>
-            <h1 class="font-heading font-bold text-2xl text-[#00355f] dark:text-white mt-6 mb-1">Join MediNova</h1>
-            <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">Create your precision healthcare account</p>
-        </div>
+    <!-- Main Content Container -->
+    <main class="w-full flex items-center justify-center p-4 relative">
+        <!-- Register Card Container -->
+        <div class="w-full max-w-[460px] bg-white dark:bg-[#08223d] border border-slate-100 dark:border-white/10 rounded-3xl p-8 sm:p-10 shadow-[0_20px_50px_rgba(0,53,95,0.08)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.5)] my-auto relative z-10">
+            
+            <!-- Brand Header -->
+            <div class="flex flex-col items-center text-center">
+                <a href="../medinova_home/code.html" class="inline-flex items-center gap-2 group cursor-pointer">
+                    <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
+                        <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
+                    </div>
+                    <span class="brand-title font-extrabold text-2xl tracking-tight text-[#00355f] dark:text-white font-sans">MediNova</span>
+                </a>
+                <h1 class="font-heading font-bold text-2xl text-[#00355f] dark:text-white mt-6 mb-1">Join MediNova</h1>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">Create your precision healthcare account</p>
+            </div>
 
         <!-- Registration Form -->
         <form action="#" method="POST" class="space-y-4" onsubmit="event.preventDefault();">
@@ -190,7 +192,8 @@
             </p>
         </div>
 
-    </div>
+        </div>
+    </main>
 
     <!-- Interactive Scripts -->
     <script>
@@ -209,16 +212,21 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const darkToggle = document.getElementById('dark-toggle');
-            if (darkToggle) {
-                darkToggle.addEventListener('click', () => {
+            const menuToggle = document.getElementById("menu-toggle");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener("click", function () {
+                    mobileMenu.classList.toggle("hidden");
+                });
+            }
+            document.querySelectorAll('.dark-toggle').forEach(btn => {
+                btn.addEventListener('click', function () {
                     const isDark = document.documentElement.classList.toggle('dark');
                     localStorage.setItem('theme', isDark ? 'dark' : 'light');
                 });
-            }
-            const rtlToggle = document.getElementById('rtl-toggle');
-            if (rtlToggle) {
-                rtlToggle.addEventListener('click', () => {
+            });
+            document.querySelectorAll('.rtl-toggle').forEach(btn => {
+                btn.addEventListener('click', function () {
                     const isRtl = document.documentElement.getAttribute('dir') === 'rtl';
                     if (isRtl) {
                         document.documentElement.setAttribute('dir', 'ltr');
@@ -228,7 +236,7 @@
                         localStorage.setItem('dir', 'rtl');
                     }
                 });
-            }
+            });
 
             document.querySelectorAll('.tilt-card').forEach(card => {
                 card.addEventListener('mousemove', e => {

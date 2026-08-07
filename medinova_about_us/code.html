@@ -33,12 +33,23 @@
                         "on-surface": "#0b1c30",
                         "on-surface-variant": "#42474f",
                         "surface-container": "#e5eeff"
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif']
                     }
                 }
             }
         }
     </script>
     <style>
+        .brand-title {
+            font-family: 'Plus Jakarta Sans', sans-serif !important;
+            font-weight: 800 !important;
+            font-size: 1.5rem !important;
+            line-height: 2rem !important;
+            letter-spacing: -0.025em !important;
+        }
         .tilt-card {
             transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
             transform-style: preserve-3d;
@@ -91,126 +102,86 @@
 
 <body
     class="bg-[#f8f9ff] dark:bg-[#001c37] text-on-surface font-sans antialiased min-h-screen flex flex-col justify-between">
-    <nav
-        class="sticky top-0 z-50 bg-white/90 dark:bg-[#001c37]/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10 px-4 md:px-10 py-4 relative">
+    <nav class="sticky top-0 z-50 bg-[#001c37] backdrop-blur-md border-b border-white/10 px-4 md:px-10 py-4 relative text-white">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <a class="flex items-center gap-2 group cursor-pointer" href="../medinova_home/code.html">
-                <div
-                    class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
-                    <span class="material-symbols-outlined text-2xl"
-                        style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
+                <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md group-hover:rotate-12 transition-transform">
+                    <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">local_pharmacy</span>
                 </div>
-                <span class="brand-title font-extrabold text-2xl tracking-tight text-primary dark:text-white font-sans">MediNova</span>
+                <span class="brand-title font-extrabold text-2xl tracking-tight text-white font-sans">MediNova</span>
             </a>
             <nav class="hidden xl:flex items-center gap-5 text-sm font-medium">
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_home/code.html">Home</a>
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_home_2/code.html">Home 2</a>
-                <a class="text-primary dark:text-white font-bold border-b-2 border-primary pb-1"
-                    href="../medinova_about_us/code.html">About</a>
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_products/code.html">Products</a>
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_services/code.html">Services</a>
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_health_blog/code.html">Blog</a>
-                <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                    href="../medinova_contact/code.html">Contact</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_home/code.html">Home</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_home_2/code.html">Home 2</a>
+                <a class="text-white font-bold border-b-2 border-sky-400 pb-1" href="../medinova_about_us/code.html">About</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_products/code.html">Products</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_services/code.html">Services</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_health_blog/code.html">Blog</a>
+                <a class="text-slate-300 hover:text-white transition-colors" href="../medinova_contact/code.html">Contact</a>
             </nav>
             <div class="hidden xl:flex items-center gap-3">
-                <button
-                    class="dark-toggle p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-300 hover:scale-110 cursor-pointer"
-                    title="Toggle dark mode">
+                <button class="dark-toggle p-2 rounded-full text-slate-300 hover:bg-white/10 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle dark mode">
                     <span class="material-symbols-outlined">dark_mode</span>
                 </button>
-                <button
-                    class="rtl-toggle p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-300 hover:scale-110 cursor-pointer"
-                    title="Toggle RTL direction">
+                <button class="rtl-toggle p-2 rounded-full text-slate-300 hover:bg-white/10 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer" title="Toggle RTL direction">
                     <span class="material-symbols-outlined">swap_horiz</span>
                 </button>
-                <a href="../medinova_register/code.html"
-                    class="text-primary border-2 border-primary px-5 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">Register</a>
-                <a href="../medinova_contact/code.html"
-                    class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">Upload
-                    Prescription</a>
+                <a href="../medinova_register/code.html" class="text-white border-2 border-white/60 px-5 py-2 rounded-full font-semibold hover:bg-white hover:text-slate-900 transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">Register</a>
+                <a href="../medinova_contact/code.html" class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">Upload Prescription</a>
             </div>
-            <button id="menu-toggle"
-                class="xl:hidden p-2 text-slate-700 dark:text-white focus:outline-none hover:text-primary transition-colors flex items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"
-                aria-label="Toggle Navigation Menu">
+            <button id="menu-toggle" class="xl:hidden p-2 text-white focus:outline-none hover:text-sky-300 transition-colors flex items-center justify-center rounded-lg hover:bg-white/10" aria-label="Toggle Navigation Menu">
                 <span class="material-symbols-outlined text-3xl">menu</span>
             </button>
         </div>
-        <div id="mobile-menu"
-            class="hidden xl:hidden absolute top-full left-0 right-0 z-50 bg-white/95 dark:bg-[#001c37]/95 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 px-6 py-6 flex flex-col gap-4 shadow-2xl">
+        <div id="mobile-menu" class="hidden xl:hidden absolute top-full left-0 right-0 z-50 bg-[#001c37]/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 flex flex-col gap-4 shadow-2xl text-white">
             <div class="flex flex-col gap-1.5">
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_home/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">home</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_home/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">home</span>
                     <span class="text-base">Home</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_home_2/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">auto_awesome_motion</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_home_2/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">auto_awesome_motion</span>
                     <span class="text-base">Home 2</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-primary dark:text-white font-bold bg-primary/10 dark:bg-white/10 transition-colors"
-                    href="../medinova_about_us/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-primary dark:text-white w-6 flex justify-center items-center shrink-0">info</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-white font-bold bg-white/15 transition-colors" href="../medinova_about_us/code.html">
+                    <span class="material-symbols-outlined text-xl text-sky-400 w-6 flex justify-center items-center shrink-0">info</span>
                     <span class="text-base">About</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_products/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">medication</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_products/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">medication</span>
                     <span class="text-base">Products</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_services/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">medical_services</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_services/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">medical_services</span>
                     <span class="text-base">Services</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_health_blog/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">article</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_health_blog/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">article</span>
                     <span class="text-base">Blog</span>
                 </a>
-                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors font-medium"
-                    href="../medinova_contact/code.html">
-                    <span
-                        class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 w-6 flex justify-center items-center shrink-0">contact_support</span>
+                <a class="flex items-center gap-3.5 py-2.5 px-3.5 rounded-xl text-slate-200 hover:text-white hover:bg-white/10 transition-colors font-medium" href="../medinova_contact/code.html">
+                    <span class="material-symbols-outlined text-xl text-slate-300 w-6 flex justify-center items-center shrink-0">contact_support</span>
                     <span class="text-base">Contact</span>
                 </a>
             </div>
-            <div class="flex items-center justify-end pt-3 pb-1 border-t border-slate-200 dark:border-white/10 px-1">
+            <div class="flex items-center justify-end pt-3 pb-1 border-t border-white/10 px-1">
                 <div class="flex items-center gap-2.5">
-                    <button
-                        class="dark-toggle flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-all cursor-pointer shadow-sm"
-                        title="Toggle dark mode">
+                    <button class="dark-toggle flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/10 text-white text-xs font-semibold hover:bg-white/20 transition-all cursor-pointer shadow-sm" title="Toggle dark mode">
                         <span class="material-symbols-outlined text-lg">dark_mode</span>
                         <span>Theme</span>
                     </button>
-                    <button
-                        class="rtl-toggle flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-slate-700 transition-all cursor-pointer shadow-sm"
-                        title="Toggle RTL direction">
+                    <button class="rtl-toggle flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/10 text-white text-xs font-semibold hover:bg-white/20 transition-all cursor-pointer shadow-sm" title="Toggle RTL direction">
                         <span class="material-symbols-outlined text-lg">swap_horiz</span>
                         <span>RTL</span>
                     </button>
                 </div>
             </div>
             <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                <a href="../medinova_register/code.html"
-                    class="flex-1 flex items-center justify-center gap-2.5 text-center text-primary dark:text-white border-2 border-primary dark:border-white/60 px-5 py-2.5 rounded-full font-semibold hover:bg-primary hover:text-white dark:hover:bg-white dark:hover:text-slate-900 transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">
+                <a href="../medinova_register/code.html" class="flex-1 flex items-center justify-center gap-2.5 text-center text-white border-2 border-white/60 px-5 py-2.5 rounded-full font-semibold hover:bg-white hover:text-slate-900 transition-all duration-300 hover:scale-105 hover:shadow-md cursor-pointer">
                     <span class="material-symbols-outlined text-xl">person_add</span>
                     <span>Register</span>
                 </a>
-                <a href="../medinova_contact/code.html"
-                    class="flex-1 flex items-center justify-center gap-2.5 text-center bg-primary text-white px-5 py-2.5 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">
+                <a href="../medinova_contact/code.html" class="flex-1 flex items-center justify-center gap-2.5 text-center bg-primary text-white px-5 py-2.5 rounded-full font-semibold hover:bg-primary/90 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer">
                     <span class="material-symbols-outlined text-xl">cloud_upload</span>
                     <span>Upload Prescription</span>
                 </a>
